@@ -5,7 +5,7 @@
     # A single nixpkgs pin serves local development and CI, and flake.lock
     # fixes the exact revision. The Ruby tools layered on top are pinned
     # separately by Gemfile.lock.
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
   };
 
   outputs =
